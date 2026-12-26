@@ -1,0 +1,769 @@
+{
+  "models/pyomo_fundamentals/exercises_1/knapsack.py": {
+    "source": "exercises/PyomoFundamentals/exercises-1/knapsack.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 25.0,
+      "x": {
+        "hammer": 1.0,
+        "wrench": -0.0,
+        "screwdriver": 1.0,
+        "towel": 1.0
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_1/knapsack_ipopt.py": {
+    "source": "exercises/PyomoFundamentals/exercises-1/knapsack_ipopt_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 25.857142865456762,
+      "x": {
+        "hammer": 1.0,
+        "wrench": 0.2857142884855868,
+        "screwdriver": 1.0,
+        "towel": 1.0
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_1/knapsack_pandas_excel.py": {
+    "source": "exercises/PyomoFundamentals/exercises-1/knapsack_pandas_excel_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 25.0,
+      "x": {
+        "hammer": 1.0,
+        "wrench": -0.0,
+        "screwdriver": 1.0,
+        "towel": 1.0
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_1/knapsack_print.py": {
+    "source": "exercises/PyomoFundamentals/exercises-1/knapsack_print_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 25.0,
+      "selected": [
+        "hammer",
+        "screwdriver",
+        "towel"
+      ]
+    }
+  },
+  "models/pyomo_fundamentals/exercises_1/knapsack_wrench.py": {
+    "source": "exercises/PyomoFundamentals/exercises-1/knapsack_wrench_soln.py",
+    "kind": "executed",
+    "note": "Two optimal solutions, so only the objective is compared.",
+    "expected": {
+      "objective": 25.0
+    }
+  },
+  "models/pyomo_fundamentals/exercises_2/knapsack_integer.py": {
+    "source": "exercises/PyomoFundamentals/exercises-2/knapsack_integer_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 44.0,
+      "x": {
+        "hammer": 0.0,
+        "wrench": 0.0,
+        "screwdriver": 0.0,
+        "towel": 4.0
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_2/knapsack_rules.py": {
+    "source": "exercises/PyomoFundamentals/exercises-2/knapsack_rules_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 25.0,
+      "x": {
+        "hammer": 1.0,
+        "wrench": -0.0,
+        "screwdriver": 1.0,
+        "towel": 1.0
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_2/warehouse_location.py": {
+    "source": "exercises/PyomoFundamentals/exercises-2/warehouse_location.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 2745.0,
+      "open": [
+        "Harlingen",
+        "Ashland"
+      ]
+    }
+  },
+  "models/pyomo_fundamentals/exercises_3/knapsack_integer_cut.py": {
+    "source": "exercises/PyomoFundamentals/exercises-3/knapsack_integer_cut_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objectives": [
+        25.0,
+        20.0,
+        19.0,
+        17.0,
+        14.0
+      ],
+      "solutions": [
+        [
+          "hammer",
+          "screwdriver",
+          "towel"
+        ],
+        [
+          "screwdriver",
+          "towel",
+          "wrench"
+        ],
+        [
+          "hammer",
+          "towel"
+        ],
+        [
+          "screwdriver",
+          "towel"
+        ],
+        [
+          "hammer",
+          "screwdriver"
+        ]
+      ]
+    }
+  },
+  "models/pyomo_fundamentals/exercises_3/knapsack_mutable_parameter.py": {
+    "source": "exercises/PyomoFundamentals/exercises-3/knapsack_mutable_parameter_soln.py",
+    "kind": "executed",
+    "note": "With a benefit of 8 there are optimal solutions with and without the wrench.",
+    "expected": {
+      "objectives": {
+        "1": 25.0,
+        "2": 25.0,
+        "3": 25.0,
+        "4": 25.0,
+        "5": 25.0,
+        "6": 25.0,
+        "7": 25.0,
+        "8": 25.0,
+        "9": 26.0,
+        "10": 27.0
+      },
+      "wrench_selected": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "9": 1,
+        "10": 1
+      }
+    }
+  },
+  "models/pyomo_fundamentals/exercises_3/lot_sizing.py": {
+    "source": "exercises/PyomoFundamentals/exercises-3/lot_sizing_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 22.63
+    }
+  },
+  "models/pyomo_fundamentals/exercises_3/warehouse_location_decorator.py": {
+    "source": "exercises/PyomoFundamentals/exercises-3/warehouse_location_decorator_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 2745.0,
+      "open": [
+        "Harlingen",
+        "Ashland"
+      ]
+    }
+  },
+  "models/pyomo_fundamentals/abstract_p_median.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 70-72",
+    "kind": "executed",
+    "expected": {
+      "objective": 12.6,
+      "open": [
+        "2",
+        "3"
+      ]
+    }
+  },
+  "models/nonlinear/evaluation_error.py": {
+    "source": "exercises/Nonlinear/exercises-1/evaluation_error_soln.py",
+    "kind": "executed",
+    "note": "Upstream stops with an evaluation error on purpose; the port has to do the same.",
+    "expected": {
+      "evaluation_error": true
+    }
+  },
+  "models/nonlinear/evaluation_error_bounds.py": {
+    "source": "exercises/Nonlinear/exercises-1/evaluation_error_bounds_soln.py",
+    "kind": "executed",
+    "note": "Upstream stops with an evaluation error on purpose; the port has to do the same with Ipopt. The optimum is derived: y^2 = x - 1 turns the objective into (x - 1.01)^2 + x - 1, which increases for x >= 1.",
+    "expected": {
+      "evaluation_error": true,
+      "objective": 0.00010000000000000018,
+      "x": 1
+    }
+  },
+  "models/nonlinear/evaluation_error_bounds2.py": {
+    "source": "exercises/Nonlinear/exercises-1/evaluation_error_bounds2_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.0010809925418366092,
+      "x": 1.001,
+      "y": 0.0316226586775465
+    }
+  },
+  "models/nonlinear/formulation_1.py": {
+    "source": "exercises/Nonlinear/exercises-1/formulation_1_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.000000000001184e-05,
+      "x": 1.0049999999999448,
+      "y": 0.004999999999946002
+    }
+  },
+  "models/nonlinear/formulation_2.py": {
+    "source": "exercises/Nonlinear/exercises-1/formulation_2_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.000000000000157e-05,
+      "x": 1.005,
+      "y": 0.005000000000000042
+    }
+  },
+  "models/nonlinear/formulation_3.py": {
+    "source": "exercises/Nonlinear/exercises-1/formulation_3_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.000000000000009e-05,
+      "x": 1.005,
+      "y": 0.004999999999999893
+    }
+  },
+  "models/nonlinear/formulation_4.py": {
+    "source": "exercises/Nonlinear/exercises-1/formulation_4_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.000000003164719e-05,
+      "x": 1.0050001257911454,
+      "y": 0.005000125791145421
+    }
+  },
+  "models/nonlinear/reactor_design.py": {
+    "source": "exercises/Nonlinear/exercises-1/reactor_design_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 1072.437200108632,
+      "sv": 1.3438117610672782,
+      "ca": 3874.2588672317133,
+      "cb": 1072.437200108632,
+      "cc": 1330.0935334088806,
+      "cd": 1861.605199625387
+    }
+  },
+  "models/nonlinear/rosenbrock.py": {
+    "source": "exercises/Nonlinear/exercises-1/rosenbrock.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 7.013645951336496e-25,
+      "x": 1.0000000000008233,
+      "y": 1.0000000000016314
+    }
+  },
+  "models/nonlinear/rosenbrock_init.py": {
+    "source": "exercises/Nonlinear/exercises-1/rosenbrock_init_soln.py",
+    "kind": "executed",
+    "expected": {
+      "solutions": {
+        "2": {
+          "objective": 2.4368087405258583e-18,
+          "x": 1.00000000012178,
+          "y": 1.0000000000879328
+        },
+        "3": {
+          "objective": 1.4483597153422573e-24,
+          "x": 1.0000000000001033,
+          "y": 1.0000000000000866
+        },
+        "4": {
+          "objective": 6.169827079000999e-25,
+          "x": 1.0000000000007296,
+          "y": 1.0000000000014302
+        },
+        "5": {
+          "objective": 3.8893320291217983e-19,
+          "x": 1.0000000003612899,
+          "y": 1.0000000006717464
+        }
+      }
+    }
+  },
+  "models/nonlinear/constrained_rosenbrock.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slide 19",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.045674818906395055,
+      "x": 0.7864151303510173,
+      "y": 0.6176982749772482
+    }
+  },
+  "models/nonlinear/cylinder.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slide 79",
+    "kind": "executed",
+    "note": "The slide has no starting point; r = h = 1 on both sides.",
+    "expected": {
+      "objective": 277.54502449419283,
+      "r": 3.837215248015673,
+      "h": 7.674430496031348
+    }
+  },
+  "models/nonlinear/ipopt_exit_conditions.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 103-110",
+    "kind": "executed",
+    "note": "The slides print min -x2 for the last two cases, which contradicts their own Ipopt logs; min x2 is used.",
+    "expected": {
+      "successful": {
+        "status": "OptimalLocal",
+        "x2": -1.7494096510394117e-08
+      },
+      "regularization": {
+        "status": "OptimalLocal",
+        "x2": 1.0
+      },
+      "infeasible": {
+        "status": "InfeasibleLocal",
+        "x2": 2.0
+      },
+      "unbounded": {
+        "status": "Unbounded"
+      }
+    }
+  },
+  "models/dynamic/small_findiff.py": {
+    "source": "exercises/Dynamic/exercises-1/small_findiff_soln.py",
+    "kind": "executed",
+    "expected": {
+      "z": [
+        -3.0,
+        -1.472135955000222,
+        -0.7267336663940898,
+        -0.30256486182590947,
+        -0.03484092647855449
+      ]
+    }
+  },
+  "models/dynamic/small_colloc.py": {
+    "source": "exercises/Dynamic/exercises-1/small_colloc_soln.py",
+    "kind": "executed",
+    "expected": {
+      "time": [
+        0.0,
+        0.0775255,
+        0.32247450000000016,
+        0.5000000000000003,
+        0.5000000000000003,
+        0.5775255000000002,
+        0.822474500000001,
+        1.000000000000002
+      ],
+      "z": [
+        -3.0,
+        -2.1172327375067947,
+        -0.699011621546753,
+        -0.3328451414134676,
+        -0.3328451414134676,
+        -0.20964794859953775,
+        0.06901129802677922,
+        0.20017626371941824
+      ]
+    }
+  },
+  "models/dynamic/small_dae.py": {
+    "source": "exercises/Dynamic/exercises-1/small_dae_soln.py",
+    "kind": "executed",
+    "expected": {
+      "z": [
+        -3.0,
+        -2.1172326284851315,
+        -0.699011687426008,
+        -0.3328451616808243,
+        -0.3328451616808243,
+        -0.20964794695076183,
+        0.0690112760847662,
+        0.20017625559386695
+      ]
+    }
+  },
+  "models/dynamic/param_est1.py": {
+    "source": "exercises/Dynamic/exercises-1/param_est1_soln.py",
+    "kind": "executed",
+    "atol": 1e-08,
+    "expected": {
+      "objective": 3.556644217007572e-07,
+      "p1": -0.0011193295288177928,
+      "p2": 0.0016227350566238826,
+      "x1_breaks": [
+        -0.0011193295288177928,
+        0.08967776820742536,
+        0.2640145318917904,
+        0.4420933308961822,
+        0.593978922578458,
+        0.8008711882521901,
+        0.9084381854647906,
+        0.9595817357834524,
+        0.9826534471875534
+      ]
+    }
+  },
+  "models/dynamic/param_est2.py": {
+    "source": "exercises/Dynamic/exercises-1/param_est2_soln.py",
+    "kind": "executed",
+    "atol": 1e-09,
+    "expected": {
+      "objective": 1.1862894024323384e-06,
+      "k1": 5.003509348488082,
+      "k2": 0.9999977260457736
+    }
+  },
+  "models/dynamic/sim.py": {
+    "source": "exercises/Dynamic/exercises-1/sim_soln.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "The reference is a numerical integration whose own error is of the order of 1e-6.",
+    "expected": {
+      "a": [
+        1.0,
+        0.9507491271056017,
+        0.9039238999722813,
+        0.859404850827787,
+        0.8170783986188439,
+        0.7768365610707795,
+        0.7385766801202518,
+        0.7022011373814693,
+        0.6676171312946072,
+        0.6347364290449721,
+        0.6034751243885685,
+        0.5737534817434973,
+        0.5454956527168029,
+        0.5186295577586153,
+        0.49308663708096506,
+        0.4688017219339084,
+        0.4457128673972785,
+        0.42376115320394314,
+        0.4028905884651325,
+        0.38304790158084795,
+        0.3641824864023116,
+        0.34624620987801014,
+        0.3291933136690928,
+        0.3129802874542013,
+        0.2975657517085979,
+        0.2829104010482465,
+        0.2689768402777445,
+        0.2557295261675762,
+        0.2431346427847193,
+        0.23116006099169145,
+        0.21977524335413748,
+        0.20895114397054496,
+        0.19866014379832264,
+        0.18887596600715267,
+        0.1795736667198216,
+        0.170729522553083,
+        0.16232096967515722,
+        0.15432653806560945,
+        0.14672581855286487,
+        0.1394994377594896,
+        0.13262896419273051,
+        0.12609687228013455,
+        0.11988650782300461,
+        0.11398201972512699,
+        0.10836831619468246,
+        0.10303109053750714,
+        0.0979567380150284,
+        0.09313229605905812,
+        0.08854545050423127,
+        0.08418452215271523,
+        0.08003837628749737,
+        0.07609641819589302,
+        0.0723486121245925,
+        0.0687853955228766,
+        0.06539766020971507,
+        0.06217677210157167,
+        0.059114523027053445,
+        0.056203089983204314,
+        0.05343503951770614,
+        0.05080332501991866,
+        0.04830122695876173,
+        0.04592235058490058,
+        0.043660639424575466,
+        0.041510323723495265,
+        0.03946590749669055,
+        0.03752217914549356,
+        0.03567418581006599,
+        0.033917206745491715,
+        0.03224675513293174,
+        0.03065857887487815,
+        0.029148623250444303,
+        0.027713028984568875,
+        0.026348140748623773,
+        0.025050477116580327,
+        0.02381672156476538,
+        0.022643728334450334,
+        0.021528508939104893,
+        0.02046821471361655,
+        0.019460137506902925,
+        0.018501711399772938,
+        0.017590489704287313,
+        0.016724143359792012,
+        0.015900466184401305,
+        0.01511735751117221,
+        0.014372816005583528,
+        0.01366494284688697,
+        0.012991934833025227,
+        0.012352072981921477,
+        0.01174372274603998,
+        0.01116533568197798,
+        0.010615435425530978,
+        0.010092616412982518,
+        0.00959554707751822,
+        0.009122959896275576,
+        0.008673647187248095,
+        0.008246462787517434,
+        0.007840318676556234,
+        0.007454177560428157,
+        0.007087052900640873,
+        0.006738010242169532
+      ],
+      "b": [
+        0.0,
+        0.049000883326074,
+        0.09509596675094308,
+        0.13843331608282586,
+        0.17915365148448067,
+        0.21739070727160192,
+        0.2532715749945457,
+        0.2869170589725517,
+        0.3184419547435935,
+        0.34795535903867997,
+        0.375560972376376,
+        0.40135729383375385,
+        0.4254379752601245,
+        0.44789196909954043,
+        0.46880383961771527,
+        0.48825392369604115,
+        0.5063185397266873,
+        0.5230702364657233,
+        0.5385779120220089,
+        0.5529070763478302,
+        0.5661199184360602,
+        0.5782755466448817,
+        0.5894301115761397,
+        0.5996369643357307,
+        0.608946802951362,
+        0.6174077430943015,
+        0.6250655229066847,
+        0.6319635756870119,
+        0.6381431856166556,
+        0.6436435382916991,
+        0.6485018394860904,
+        0.6527534402647257,
+        0.6564319177333524,
+        0.6595691807424522,
+        0.662195481374571,
+        0.6643395554150692,
+        0.6660286984431354,
+        0.6672888479105029,
+        0.6681446242532192,
+        0.6686193621232958,
+        0.6687352276766155,
+        0.6685132634422238,
+        0.6679734314313746,
+        0.6671346983697024,
+        0.6660150903595701,
+        0.6646316605727179,
+        0.6630005930780459,
+        0.6611372774804818,
+        0.6590563010630149,
+        0.6567714655065112,
+        0.6542958998891504,
+        0.6516420662124931,
+        0.6488217356515752,
+        0.6458460956407898,
+        0.6427257733394903,
+        0.6394708109183299,
+        0.6360907256995627,
+        0.6325945609994161,
+        0.6289908805902298,
+        0.6252877720229172,
+        0.6214929212282165,
+        0.6176136153259884,
+        0.613656725707918,
+        0.6096287723841058,
+        0.605535940101083,
+        0.6013840650212532,
+        0.5971786667022595,
+        0.592924981296063,
+        0.5886279592298598,
+        0.5842922641566963,
+        0.5799223195436174,
+        0.57552231102757,
+        0.5710961757448589,
+        0.5666476397980202,
+        0.5621802294418086,
+        0.5576972637097035,
+        0.5532018712100719,
+        0.5486970118647938,
+        0.5441854759930241,
+        0.5396698821156818,
+        0.5351527056217416,
+        0.5306362807204292,
+        0.5261227938366192,
+        0.5216143052373897,
+        0.5171127567007651,
+        0.5126199674974189,
+        0.5081376429488546,
+        0.5036673886064491,
+        0.4992107099371406,
+        0.4947690101942989,
+        0.49034360787215836,
+        0.48593573825578734,
+        0.48154654938927255,
+        0.4771771144474932,
+        0.4728284369350919,
+        0.4685014485503603,
+        0.46419701335353075,
+        0.45991593697227773,
+        0.4556589665235995,
+        0.45142678891678234
+      ]
+    }
+  },
+  "models/dynamic/pendulum.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 215-217",
+    "kind": "executed",
+    "note": "The slides stop before the discretised model is solved; that solve was added to the reference.",
+    "expected": {
+      "theta_breaks": [
+        3.04,
+        2.3956915926132547,
+        -1.441059275011644,
+        -0.36571462578176617,
+        1.1549337906131953,
+        -1.173640926582363,
+        0.8387798134994574,
+        -0.40821985951956813,
+        0.030680417819627114
+      ]
+    }
+  },
+  "models/dynamic/optimal_control.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 191-202",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.16981509216132962,
+      "objective_piecewise": 0.19246120821954357,
+      "u_piecewise": [
+        6.889205315433835,
+        -1.5587072213607596,
+        -2.668390704906387,
+        -0.5306411261985393,
+        1.895980778267138,
+        1.3388461738030424,
+        -0.03699436630657253
+      ]
+    }
+  },
+  "models/dynamic/pde.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 211-214",
+    "kind": "executed",
+    "atol": 1e-08,
+    "expected": {
+      "u_right": [
+        -0.0003377633811179891,
+        -0.009468674659933798,
+        -0.01598303381267252,
+        -0.020634533292120536,
+        -0.02387554859834994,
+        -0.02603184508407836,
+        -0.027352411107245296,
+        -0.028031879616948842,
+        -0.0282236617152088,
+        -0.028048920969133268,
+        -0.027603241934371102,
+        -0.02696180236186877,
+        -0.02618346998008952,
+        -0.025314079656857422,
+        -0.02438906623164026,
+        -0.023435582906426663,
+        -0.022474205856663234,
+        -0.021520304941670173,
+        -0.020585144654032238,
+        -0.01967676709623765,
+        -0.018800698901059766
+      ],
+      "u_middle": [
+        0.9510574243572879,
+        0.8680454143277259,
+        0.7916523353088347,
+        0.7213581569081619,
+        0.6567402695270366,
+        0.5974198554186143,
+        0.5430402286079014,
+        0.4932590252599271,
+        0.4477463204295883,
+        0.40618514020294383,
+        0.3682726968813977,
+        0.33372158127168344,
+        0.30226061711920404,
+        0.2736353134843335,
+        0.2476079496380162,
+        0.22395735990139257,
+        0.20247848939679916,
+        0.18298178401110202,
+        0.16529246709877246,
+        0.14924974485493625,
+        0.1347059730058455
+      ]
+    }
+  },
+  "models/gdp/strip_packing.py": {
+    "source": "exercises/GDP/exercises-1/strip_packing_soln.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 11.0
+    }
+  },
+  "models/python/strip_packing.py": {
+    "source": "exercises/Python/stripPacking.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 10.999999
+    }
+  },
+  "models/python/sum_generator_exercise.py": {
+    "source": "exercises/Python/sum_generator_exercise.py",
+    "kind": "executed",
+    "note": "The upstream script has no imports and no solve; both were added to the reference.",
+    "expected": {
+      "selected": 1
+    }
+  },
+  "models/cp/mouse_schedule.py": {
+    "source": "Pyomo-Workshop-December-2023.pdf, slides 242-243",
+    "kind": "derived",
+    "note": "CP Optimizer is not available; brute force over integer schedules finds exactly one choice of starts.",
+    "expected": {
+      "starts": {
+        "cookie_0": 0,
+        "cookie_1": 8,
+        "read_story": 17,
+        "sweep_crumbs": 16
+      },
+      "num_crumbs": 5
+    }
+  }
+}
